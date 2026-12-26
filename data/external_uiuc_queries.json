@@ -1,0 +1,302 @@
+[
+  {
+    "query_id": "uiuc_q01",
+    "category": "Computer Science",
+    "student_query": "I want a first-year coding class to learn basic programming and computational problem solving from scratch.",
+    "target_course_code": "CS 124"
+  },
+  {
+    "query_id": "uiuc_q02",
+    "category": "Computer Science",
+    "student_query": "Looking for a math class tailored to computer science covering sets, logic, Boolean algebra, and proofs.",
+    "target_course_code": "CS 173"
+  },
+  {
+    "query_id": "uiuc_q03",
+    "category": "Computer Science",
+    "student_query": "Which lecture teaches how to implement lists, stacks, queues, and trees in an object-oriented language?",
+    "target_course_code": "CS 225"
+  },
+  {
+    "query_id": "uiuc_q04",
+    "category": "Computer Science",
+    "student_query": "I want to understand how CPUs work from digital logic gates up to hardware architecture.",
+    "target_course_code": "CS 233"
+  },
+  {
+    "query_id": "uiuc_q05",
+    "category": "Computer Science",
+    "student_query": "Looking for a low-level coding class on POSIX processes, synchronization, signals, and inter-process communication.",
+    "target_course_code": "CS 341"
+  },
+  {
+    "query_id": "uiuc_q06",
+    "category": "Computer Science",
+    "student_query": "Which course covers floating-point arithmetic and computational algorithms for solving linear equations in science and engineering?",
+    "target_course_code": "CS 357"
+  },
+  {
+    "query_id": "uiuc_q07",
+    "category": "Computer Science",
+    "student_query": "I need an applied probability and statistical modeling class designed specifically for computing students.",
+    "target_course_code": "CS 361"
+  },
+  {
+    "query_id": "uiuc_q08",
+    "category": "Computer Science",
+    "student_query": "Recommend a theoretical lecture on divide-and-conquer, dynamic programming, recursion, and algorithm analysis.",
+    "target_course_code": "CS 374"
+  },
+  {
+    "query_id": "uiuc_q09",
+    "category": "Computer Science",
+    "student_query": "I want to learn how search engines work, including vector space retrieval models and automated text analysis.",
+    "target_course_code": "CS 410"
+  },
+  {
+    "query_id": "uiuc_q10",
+    "category": "Computer Science",
+    "student_query": "Looking for a technical class on relational schemas, entity-relationship modeling, and how databases organize records.",
+    "target_course_code": "CS 411"
+  },
+  {
+    "query_id": "uiuc_q11",
+    "category": "Computer Science",
+    "student_query": "Which elective teaches data warehousing, pattern discovery, and large-scale analytical querying?",
+    "target_course_code": "CS 412"
+  },
+  {
+    "query_id": "uiuc_q12",
+    "category": "Computer Science",
+    "student_query": "I want a project-based team lecture focused on building video games and understanding game engine internals.",
+    "target_course_code": "CS 415"
+  },
+  {
+    "query_id": "uiuc_q13",
+    "category": "Computer Science",
+    "student_query": "Looking for a hands-on technical course about virtual reality and augmented reality headset systems.",
+    "target_course_code": "CS 417"
+  },
+  {
+    "query_id": "uiuc_q14",
+    "category": "Computer Science",
+    "student_query": "Which class explains functional programming, type abstractions, and how compilers translate source code?",
+    "target_course_code": "CS 421"
+  },
+  {
+    "query_id": "uiuc_q15",
+    "category": "Computer Science",
+    "student_query": "I want to study kernel internals like virtual memory, process scheduling, deadlock, and concurrency.",
+    "target_course_code": "CS 423"
+  },
+  {
+    "query_id": "uiuc_q16",
+    "category": "Computer Science",
+    "student_query": "Recommend a class on fault-tolerant multi-machine protocols, reliable broadcast, consensus, and transactions.",
+    "target_course_code": "CS 425"
+  },
+  {
+    "query_id": "uiuc_q17",
+    "category": "Computer Science",
+    "student_query": "Looking for a lecture about software development lifecycles, requirements analysis, and large-scale system design.",
+    "target_course_code": "CS 427"
+  },
+  {
+    "query_id": "uiuc_q18",
+    "category": "Computer Science",
+    "student_query": "I want to build real-time software for microcontrollers and learn about real-time operating systems.",
+    "target_course_code": "CS 431"
+  },
+  {
+    "query_id": "uiuc_q19",
+    "category": "Computer Science",
+    "student_query": "Which course focuses on networking architecture designed specifically for large-scale cloud data centers?",
+    "target_course_code": "CS 435"
+  },
+  {
+    "query_id": "uiuc_q20",
+    "category": "Computer Science",
+    "student_query": "I want to learn the OSI model and how transport, network, and data-link internet protocols operate.",
+    "target_course_code": "CS 438"
+  },
+  {
+    "query_id": "uiuc_q21",
+    "category": "Computer Science",
+    "student_query": "Looking for a broad introduction to intelligent agents, heuristic search, and knowledge representation.",
+    "target_course_code": "CS 440"
+  },
+  {
+    "query_id": "uiuc_q22",
+    "category": "Data Science & Statistics",
+    "student_query": "I want an entry-level, project-driven class combining coding and statistics to explore real-world datasets.",
+    "target_course_code": "STAT 107"
+  },
+  {
+    "query_id": "uiuc_q23",
+    "category": "Data Science & Statistics",
+    "student_query": "Which course walks through the full data workflow from forming hypotheses and cleaning data to analysis and reporting?",
+    "target_course_code": "STAT 207"
+  },
+  {
+    "query_id": "uiuc_q24",
+    "category": "Data Science & Statistics",
+    "student_query": "I am looking for a statistics lecture focused on biological and life-sciences experiments.",
+    "target_course_code": "STAT 212"
+  },
+  {
+    "query_id": "uiuc_q25",
+    "category": "Data Science & Statistics",
+    "student_query": "Recommend an elective on designing clear charts and effectively presenting analytical findings to an audience.",
+    "target_course_code": "BDI 367"
+  },
+  {
+    "query_id": "uiuc_q26",
+    "category": "Business & Finance",
+    "student_query": "I want a beginner business class teaching probability distributions and linear regression for management decisions.",
+    "target_course_code": "BADM 210"
+  },
+  {
+    "query_id": "uiuc_q27",
+    "category": "Business & Finance",
+    "student_query": "Looking for a lecture on sourcing materials, manufacturing logistics, and delivering products to customers efficiently.",
+    "target_course_code": "BADM 275"
+  },
+  {
+    "query_id": "uiuc_q28",
+    "category": "Business & Finance",
+    "student_query": "Which course introduces contracts, intellectual property, employment regulations, and corporate legal systems?",
+    "target_course_code": "BADM 300"
+  },
+  {
+    "query_id": "uiuc_q29",
+    "category": "Business & Finance",
+    "student_query": "I want to learn the fundamentals of planning, managing, and executing marketing strategies for products.",
+    "target_course_code": "BADM 320"
+  },
+  {
+    "query_id": "uiuc_q30",
+    "category": "Business & Finance",
+    "student_query": "Recommend an introductory class on launching startups and understanding the business concepts behind new ventures.",
+    "target_course_code": "BADM 346"
+  },
+  {
+    "query_id": "uiuc_q31",
+    "category": "Business & Finance",
+    "student_query": "Looking for a hands-on class about digital brand campaigns, online audiences, and creating social media content.",
+    "target_course_code": "BADM 364"
+  },
+  {
+    "query_id": "uiuc_q32",
+    "category": "Business & Finance",
+    "student_query": "Which business IT lecture covers cybersecurity risks and managing organizational information security?",
+    "target_course_code": "BADM 370"
+  },
+  {
+    "query_id": "uiuc_q33",
+    "category": "Business & Finance",
+    "student_query": "I want a beginner economics class explaining how individual consumers and firms make pricing and purchasing decisions.",
+    "target_course_code": "ECON 102"
+  },
+  {
+    "query_id": "uiuc_q34",
+    "category": "Business & Finance",
+    "student_query": "Looking for a course about national income, inflation, employment levels, and economy-wide output.",
+    "target_course_code": "ECON 103"
+  },
+  {
+    "query_id": "uiuc_q35",
+    "category": "Business & Finance",
+    "student_query": "Which introductory lecture explains personal risk protection like auto, home, and health coverage policies?",
+    "target_course_code": "FIN 230"
+  },
+  {
+    "query_id": "uiuc_q36",
+    "category": "Business & Finance",
+    "student_query": "I am interested in property valuation, brokerage, development, and investing in commercial buildings.",
+    "target_course_code": "FIN 241"
+  },
+  {
+    "query_id": "uiuc_q37",
+    "category": "Business & Finance",
+    "student_query": "Recommend an intermediate finance class covering portfolio theory and how capital markets function.",
+    "target_course_code": "FIN 300"
+  },
+  {
+    "query_id": "uiuc_q38",
+    "category": "Social Sciences",
+    "student_query": "I want a psychology lecture about how group dynamics and social environments shape human perception and behavior.",
+    "target_course_code": "PSYC 201"
+  },
+  {
+    "query_id": "uiuc_q39",
+    "category": "Social Sciences",
+    "student_query": "Looking for a science class on how the human brain drives memory, motivation, perception, and cognition.",
+    "target_course_code": "PSYC 210"
+  },
+  {
+    "query_id": "uiuc_q40",
+    "category": "Social Sciences",
+    "student_query": "Which sociology elective explores worldwide poverty, social stratification, and structural inequality?",
+    "target_course_code": "SOC 160"
+  },
+  {
+    "query_id": "uiuc_q41",
+    "category": "Humanities & Communication",
+    "student_query": "I want a practical humanities class to sharpen critical thinking and learn how to evaluate the validity of arguments.",
+    "target_course_code": "PHIL 102"
+  },
+  {
+    "query_id": "uiuc_q42",
+    "category": "Humanities & Communication",
+    "student_query": "Looking for an introductory philosophy course examining moral theories and everyday ethical dilemmas.",
+    "target_course_code": "PHIL 104"
+  },
+  {
+    "query_id": "uiuc_q43",
+    "category": "Humanities & Communication",
+    "student_query": "Recommend a beginner class where I can practice organizing and delivering persuasive oral presentations.",
+    "target_course_code": "CMN 101"
+  },
+  {
+    "query_id": "uiuc_q44",
+    "category": "Humanities & Communication",
+    "student_query": "Which linguistics course explains the origin of writing systems and why human languages and pronunciation evolve over time?",
+    "target_course_code": "LING 210"
+  },
+  {
+    "query_id": "uiuc_q45",
+    "category": "Humanities & Communication",
+    "student_query": "I am curious about psycholinguistics and how children and adults acquire and process spoken language in the mind.",
+    "target_course_code": "LING 225"
+  },
+  {
+    "query_id": "uiuc_q46",
+    "category": "Humanities & Communication",
+    "student_query": "Looking for a fun humanities elective about the historical evolution of board games, video games, and gaming culture.",
+    "target_course_code": "IS 142"
+  },
+  {
+    "query_id": "uiuc_q47",
+    "category": "Natural Sciences & Engineering",
+    "student_query": "I want an earth science class explaining extreme storms, hurricanes, tornadoes, and their economic impacts.",
+    "target_course_code": "ATMS 120"
+  },
+  {
+    "query_id": "uiuc_q48",
+    "category": "Natural Sciences & Engineering",
+    "student_query": "Which elective gives a broad physical and social overview of global warming and environmental change?",
+    "target_course_code": "ATMS 140"
+  },
+  {
+    "query_id": "uiuc_q49",
+    "category": "Natural Sciences & Engineering",
+    "student_query": "Recommend a beginner science class about the night sky, planets in the solar system, stars, and space.",
+    "target_course_code": "ASTR 100"
+  },
+  {
+    "query_id": "uiuc_q50",
+    "category": "Natural Sciences & Engineering",
+    "student_query": "Looking for an advanced engineering course applying neural networks and deep learning to medical scans and images.",
+    "target_course_code": "BIOE 486"
+  }
+]

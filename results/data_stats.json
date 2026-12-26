@@ -1,0 +1,112 @@
+{
+  "coursera_primary": {
+    "raw_rows": 6645,
+    "clean_unique_courses": 6577,
+    "courses_with_min_skills": 4505,
+    "total_retrieval_pairs": 8296,
+    "clean_level_balance": {
+      "Beginner": 3555,
+      "Intermediate": 2009,
+      "Unspecified": 763,
+      "Advanced": 250
+    },
+    "splits": {
+      "train": {
+        "unique_courses": 3153,
+        "pairs": 5814,
+        "level_balance_courses": {
+          "Beginner": 1788,
+          "Intermediate": 1027,
+          "Unspecified": 223,
+          "Advanced": 115
+        }
+      },
+      "val": {
+        "unique_courses": 676,
+        "pairs": 1233,
+        "level_balance_courses": {
+          "Beginner": 383,
+          "Intermediate": 220,
+          "Unspecified": 48,
+          "Advanced": 25
+        }
+      },
+      "test": {
+        "unique_courses": 676,
+        "pairs": 1249,
+        "level_balance_courses": {
+          "Beginner": 383,
+          "Intermediate": 220,
+          "Unspecified": 48,
+          "Advanced": 25
+        }
+      }
+    },
+    "text_lengths_words": {
+      "student_query": {
+        "min": 6,
+        "median": 12.0,
+        "mean": 12.2,
+        "p90": 16.0,
+        "max": 36
+      },
+      "course_description": {
+        "min": 17,
+        "median": 416.0,
+        "mean": 483.41,
+        "p90": 857.4000000000005,
+        "max": 5347
+      },
+      "course_text": {
+        "min": 25,
+        "median": 440.0,
+        "mean": 505.09,
+        "p90": 867.0,
+        "max": 2837
+      }
+    }
+  },
+  "uiuc_external": {
+    "raw_section_rows": 12382,
+    "clean_unique_courses": 3577,
+    "unique_departments": 179,
+    "level_balance_courses": {
+      "Intermediate": 1584,
+      "Advanced": 1084,
+      "Beginner": 909
+    },
+    "eval_queries": 50,
+    "eval_departments_covered": 15,
+    "eval_category_balance": {
+      "Computer Science": 21,
+      "Business & Finance": 12,
+      "Humanities & Communication": 6,
+      "Data Science & Statistics": 4,
+      "Natural Sciences & Engineering": 4,
+      "Social Sciences": 3
+    },
+    "text_lengths_words": {
+      "eval_query": {
+        "min": 11,
+        "median": 15.0,
+        "mean": 14.76,
+        "p90": 17.1,
+        "max": 19
+      },
+      "course_description": {
+        "min": 10,
+        "median": 61.0,
+        "mean": 65.06,
+        "p90": 101.0,
+        "max": 342
+      },
+      "course_text": {
+        "min": 21,
+        "median": 74.0,
+        "mean": 77.75,
+        "p90": 113.0,
+        "max": 356
+      }
+    }
+  }
+}

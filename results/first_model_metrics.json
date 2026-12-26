@@ -1,0 +1,27 @@
+{
+  "config": {
+    "base_model": "distilbert-base-uncased",
+    "seed": 42,
+    "epochs": 4,
+    "batch_size": 32,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "scale": 20.0,
+    "query_max_len": 64,
+    "course_max_len": 256,
+    "device_name": "Tesla T4",
+    "train_seconds": 317.9,
+    "best_val_mrr10": 0.5815
+  },
+  "coursera_test": {
+    "num_queries": 1249,
+    "num_corpus": 676,
+    "Recall@1": 0.4588,
+    "Recall@5": 0.7454,
+    "Recall@10": 0.8255,
+    "MRR@10": 0.5795,
+    "NDCG@10": 0.639,
+    "median_rank": 2,
+    "mean_rank": 8.96
+  }
+}

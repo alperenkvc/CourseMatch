@@ -1,0 +1,57 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Raw and processed data files (keep download/prep scripts and small samples only)
+data/raw/
+data/processed/
+*.parquet
+*.arrow
+*.jsonl
+*.tsv
+*.csv
+!data/sample/**
+!data/*sample*.csv
+!results/*.csv
+
+# Model weights and checkpoints (>100 MB forbidden on GitHub; host on Hugging Face Hub)
+models/
+checkpoints/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+*.gguf
+*.h5
+
+# Hugging Face / cache directories
+.cache/
+huggingface_cache/
+
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+kaggle.json
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

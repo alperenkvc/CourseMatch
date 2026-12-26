@@ -1,0 +1,17 @@
+# Core data collection, preparation, and baseline dependencies
+datasets==5.2.0
+numpy==2.5.5
+pandas==3.1.2
+requests==2.34.2
+scikit-learn==1.9.1
+tqdm==4.70.1
+
+# Transformer model and inference dependencies
+torch==2.15.0
+transformers==5.27.0
+
+# Plotting training curves and evaluation figures
+matplotlib==3.11.2
+
+# Web application interface
+gradio==6.33.0

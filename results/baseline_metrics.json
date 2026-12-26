@@ -1,0 +1,67 @@
+{
+  "config": {
+    "base_model": "distilbert-base-uncased",
+    "query_max_len": 64,
+    "course_max_len": 256,
+    "device": "cpu",
+    "distilbert_eval_seconds": 154.47
+  },
+  "datasets": {
+    "coursera_test": {
+      "num_queries": 1249,
+      "num_corpus": 676,
+      "models": {
+        "tfidf": {
+          "num_queries": 1249,
+          "num_corpus": 676,
+          "Recall@1": 0.4852,
+          "Recall@5": 0.7382,
+          "Recall@10": 0.8175,
+          "MRR@10": 0.5946,
+          "NDCG@10": 0.6484,
+          "median_rank": 2,
+          "mean_rank": 22.94
+        },
+        "untuned_distilbert": {
+          "num_queries": 1249,
+          "num_corpus": 676,
+          "Recall@1": 0.1233,
+          "Recall@5": 0.3042,
+          "Recall@10": 0.3971,
+          "MRR@10": 0.2003,
+          "NDCG@10": 0.2468,
+          "median_rank": 20,
+          "mean_rank": 70.68
+        }
+      }
+    },
+    "uiuc_external": {
+      "num_queries": 50,
+      "num_corpus": 3577,
+      "models": {
+        "tfidf": {
+          "num_queries": 50,
+          "num_corpus": 3577,
+          "Recall@1": 0.5,
+          "Recall@5": 0.82,
+          "Recall@10": 0.84,
+          "MRR@10": 0.64,
+          "NDCG@10": 0.6905,
+          "median_rank": 1,
+          "mean_rank": 12.62
+        },
+        "untuned_distilbert": {
+          "num_queries": 50,
+          "num_corpus": 3577,
+          "Recall@1": 0.26,
+          "Recall@5": 0.58,
+          "Recall@10": 0.7,
+          "MRR@10": 0.3939,
+          "NDCG@10": 0.4675,
+          "median_rank": 4,
+          "mean_rank": 56.32
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "config": {
+    "base_model": "distilbert-base-uncased",
+    "seed": 42,
+    "epochs": 4,
+    "batch_size": 32,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "scale": 20.0,
+    "query_max_len": 64,
+    "course_max_len": 256,
+    "device_name": "Tesla T4",
+    "train_seconds": 317.9,
+    "best_val_mrr10": 0.5815
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0653,
+      "val_loss": 0.5919,
+      "val_metrics": {
+        "Recall@1": 0.438,
+        "Recall@5": 0.7251,
+        "Recall@10": 0.8248,
+        "MRR@10": 0.5595,
+        "NDCG@10": 0.623
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4848,
+      "val_loss": 0.5357,
+      "val_metrics": {
+        "Recall@1": 0.4461,
+        "Recall@5": 0.7388,
+        "Recall@10": 0.8394,
+        "MRR@10": 0.5725,
+        "NDCG@10": 0.6366
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3265,
+      "val_loss": 0.5119,
+      "val_metrics": {
+        "Recall@1": 0.4574,
+        "Recall@5": 0.7518,
+        "Recall@10": 0.8483,
+        "MRR@10": 0.5815,
+        "NDCG@10": 0.6456
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2561,
+      "val_loss": 0.5044,
+      "val_metrics": {
+        "Recall@1": 0.4509,
+        "Recall@5": 0.7518,
+        "Recall@10": 0.854,
+        "MRR@10": 0.5787,
+        "NDCG@10": 0.6449
+      }
+    }
+  ]
+}
